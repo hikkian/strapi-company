@@ -1,0 +1,70 @@
+{
+  "collectionName": "components_blocks_library_access_modals",
+  "info": {
+    "displayName": "🔐 Модалка доступа к материалу",
+    "icon": "lock",
+    "description": "Тексты и настройки формы запроса доступа к закрытым материалам библиотеки"
+  },
+  "attributes": {
+    "badgeLabel": {
+      "type": "string",
+      "default": "Закрытый материал"
+    },
+    "title": {
+      "type": "string",
+      "default": "Получить доступ"
+    },
+    "description": {
+      "type": "text",
+      "default": "Оставьте имя, рабочий email и коротко расскажите о себе. Мы рассмотрим запрос и после одобрения отправим персональную ссылку на скачивание."
+    },
+    "nameLabel": {
+      "type": "string",
+      "default": "Как к вам обращаться"
+    },
+    "namePlaceholder": {
+      "type": "string",
+      "default": "Имя"
+    },
+    "emailLabel": {
+      "type": "string",
+      "default": "Рабочий email"
+    },
+    "emailPlaceholder": {
+      "type": "string",
+      "default": "Корпоративный Email"
+    },
+    "aboutLabel": {
+      "type": "string",
+      "default": "Расскажите о себе"
+    },
+    "aboutPlaceholder": {
+      "type": "text",
+      "default": "Опишите вашу роль, компанию, задачу и зачем вам нужен этот материал."
+    },
+    "consentLabel": {
+      "type": "string",
+      "default": "Я согласен с политикой обработки персональных данных"
+    },
+    "submitLabel": {
+      "type": "string",
+      "default": "Отправить"
+    },
+    "submittingLabel": {
+      "type": "string",
+      "default": "Отправка..."
+    },
+    "successMessage": {
+      "type": "string",
+      "default": "Запрос отправлен. После одобрения мы пришлем персональную ссылку на скачивание по email."
+    },
+    "errorMessage": {
+      "type": "string",
+      "default": "Не удалось отправить заявку"
+    },
+    "missingResourceMessage": {
+      "type": "string",
+      "default": "Не удалось определить материал"
+    }
+  }
+}

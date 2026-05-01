@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_blocks_news_previews",
+  "info": {
+    "displayName": "📰 Превью новостей",
+    "icon": "file",
+    "description": "Latest news block — heading, selected posts (ordered), 'View All' button."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "string"
+    },
+    "initialItemsCount": {
+      "type": "integer",
+      "displayName": "Карточек при первой загрузке",
+      "default": 6
+    },
+    "loadMoreLabel": {
+      "type": "string",
+      "displayName": "Кнопка «Показать ещё»",
+      "default": "Показать ещё"
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "shared.link"
+    },
+    "media_posts": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::media-post.media-post"
+    }
+  }
+}

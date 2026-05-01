@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_faq_items",
+  "info": {
+    "displayName": "❓ Элемент FAQ",
+    "icon": "question",
+    "description": "Single Q&A — question text + richtext answer."
+  },
+  "attributes": {
+    "question": {
+      "type": "string",
+      "required": true
+    },
+    "answer": {
+      "type": "richtext",
+      "required": true
+    }
+  }
+}

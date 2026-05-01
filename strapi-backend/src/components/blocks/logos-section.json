@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_logos_sections",
+  "info": {
+    "displayName": "🏷️ Лента логотипов",
+    "icon": "picture",
+    "description": "Scrolling logo carousel — client, partner, or vendor logos."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "logos": {
+      "type": "component",
+      "component": "shared.logo-card",
+      "repeatable": true
+    }
+  }
+}

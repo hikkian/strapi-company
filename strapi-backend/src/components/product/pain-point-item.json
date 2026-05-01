@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_product_pain_point_items",
+  "info": {
+    "displayName": "Элемент болевой точки",
+    "icon": "bulletList",
+    "description": "Pain point item with title and description only."
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_shared_heroes",
+  "info": {
+    "displayName": "🎯 Hero баннер",
+    "icon": "star",
+    "description": "Шапка страницы: бейдж, заголовок, акцентная строка и подзаголовок"
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "displayName": "Бейдж"
+    },
+    "title": {
+      "type": "string",
+      "displayName": "Старый заголовок"
+    },
+    "titlePrimary": {
+      "type": "string",
+      "displayName": "Главный заголовок"
+    },
+    "titleAccent": {
+      "type": "string",
+      "displayName": "Акцентный заголовок"
+    },
+    "subtitle": {
+      "type": "text",
+      "displayName": "Подзаголовок"
+    }
+  }
+}

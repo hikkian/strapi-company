@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_blocks_library_catalogs",
+  "info": {
+    "displayName": "📚 Каталог материалов",
+    "icon": "archive",
+    "description": "Секция карточек библиотеки: выбор материалов из коллекции"
+  },
+  "attributes": {
+    "detailsButtonLabel": {
+      "type": "string",
+      "default": "Скачать"
+    },
+    "gatedButtonLabel": {
+      "type": "string",
+      "default": "Получить доступ"
+    },
+    "initialItemsCount": {
+      "type": "integer",
+      "displayName": "Карточек при первой загрузке",
+      "default": 6
+    },
+    "loadMoreLabel": {
+      "type": "string",
+      "displayName": "Кнопка «Показать ещё»",
+      "default": "Показать ещё"
+    },
+    "resources": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::library-resource.library-resource"
+    }
+  }
+}

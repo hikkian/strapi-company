@@ -1,0 +1,130 @@
+{
+  "kind": "collectionType",
+  "collectionName": "library_access_requests",
+  "info": {
+    "singularName": "library-access-request",
+    "pluralName": "library-access-requests",
+    "displayName": "🔐 Запросы доступа к библиотеке",
+    "description": "Заявки на получение закрытых материалов. Менеджер вручную меняет статус на «sent», после чего система сразу отправляет email с персональной временной ссылкой на скачивание."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "requesterName": {
+      "type": "string",
+      "displayName": "Имя заявителя",
+      "description": "Как представился пользователь в форме доступа.",
+      "required": true
+    },
+    "requesterEmail": {
+      "type": "email",
+      "displayName": "Email заявителя",
+      "description": "На этот адрес автоматически уйдет письмо с персональной ссылкой после одобрения.",
+      "required": true
+    },
+    "about": {
+      "type": "text",
+      "displayName": "О заявителе",
+      "description": "Роль, компания, задача и причина запроса.",
+      "required": true
+    },
+    "requestStatus": {
+      "type": "enumeration",
+      "columnName": "status",
+      "displayName": "Статус заявки",
+      "description": "Главное поле процесса. При смене на «sent» система сразу отправляет email со ссылкой. Если отправка не удалась, статус не сохранится.",
+      "enum": [
+        "new",
+        "in_review",
+        "sent",
+        "rejected"
+      ],
+      "default": "new",
+      "required": true
+    },
+    "libraryResource": {
+      "type": "relation",
+      "displayName": "Связанный материал",
+      "description": "Какой закрытый материал запросил пользователь.",
+      "relation": "manyToOne",
+      "target": "api::library-resource.library-resource"
+    },
+    "resourceTitle": {
+      "type": "string",
+      "displayName": "Название материала",
+      "description": "Снимок названия материала на момент подачи заявки.",
+      "required": true
+    },
+    "consent": {
+      "type": "boolean",
+      "displayName": "Согласие на обработку данных",
+      "description": "Подтвердил ли пользователь согласие в форме.",
+      "default": false,
+      "required": true
+    },
+    "locale": {
+      "type": "string",
+      "displayName": "Локаль",
+      "description": "Язык заявки с сайта."
+    },
+    "source": {
+      "type": "string",
+      "displayName": "Источник",
+      "description": "Откуда пришла заявка. Обычно website.",
+      "default": "website"
+    },
+    "requestOrigin": {
+      "type": "string",
+      "displayName": "Адрес сайта для ссылки",
+      "description": "С какого домена или адреса пришла заявка. Если PUBLIC_URL пуст, ссылка на скачивание строится отсюда."
+    },
+    "managerNote": {
+      "type": "text",
+      "displayName": "Комментарий менеджера",
+      "description": "Внутренние заметки по решению. Пользователю не отправляются."
+    },
+    "requestedAt": {
+      "type": "datetime",
+      "displayName": "Дата заявки",
+      "description": "Когда пользователь отправил форму.",
+      "required": true
+    },
+    "rejectedAt": {
+      "type": "datetime",
+      "displayName": "Отклонена",
+      "description": "Когда заявка была отклонена."
+    },
+    "sentAt": {
+      "type": "datetime",
+      "displayName": "Письмо отправлено",
+      "description": "Когда пользователю ушло письмо с персональной ссылкой."
+    },
+    "accessTokenHash": {
+      "type": "string",
+      "displayName": "Хеш ссылки",
+      "description": "Техническое поле. Заполняется автоматически, вручную не редактируется."
+    },
+    "accessTokenExpiresAt": {
+      "type": "datetime",
+      "displayName": "Ссылка действует до",
+      "description": "Когда истекает временная ссылка на скачивание."
+    },
+    "accessLinkSentAt": {
+      "type": "datetime",
+      "displayName": "Ссылка отправлена",
+      "description": "Когда именно была сформирована и отправлена персональная ссылка."
+    },
+    "downloadCount": {
+      "type": "integer",
+      "displayName": "Количество скачиваний",
+      "description": "Сколько раз файл скачали по выданной ссылке.",
+      "default": 0
+    },
+    "lastDownloadedAt": {
+      "type": "datetime",
+      "displayName": "Последнее скачивание",
+      "description": "Когда файл последний раз скачивали по ссылке."
+    }
+  }
+}

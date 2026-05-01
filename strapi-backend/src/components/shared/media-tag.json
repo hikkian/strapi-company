@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_shared_media_tags",
+  "info": {
+    "displayName": "Хэштег публикации",
+    "icon": "hashtag"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    }
+  },
+  "config": {}
+}

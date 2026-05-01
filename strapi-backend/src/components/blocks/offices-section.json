@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_offices_sections",
+  "info": {
+    "displayName": "🏬 Список офисов",
+    "icon": "pinMap",
+    "description": "Office locations list — city, address, contacts, hours."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "offices": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::office.office"
+    }
+  }
+}

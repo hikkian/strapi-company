@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_blocks_home_products_sections",
+  "info": {
+    "displayName": "🗂️ Секция продуктов (главная)",
+    "icon": "apps",
+    "description": "Раздел на главной: заголовок, первый (крупный) продукт и список продуктов"
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "detailsButtonLabel": {
+      "type": "string",
+      "default": "Подробнее"
+    },
+    "featuredProduct": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product"
+    },
+    "products": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product.product"
+    }
+  }
+}

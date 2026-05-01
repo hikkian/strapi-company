@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_blocks_hr_manifestos",
+  "info": {
+    "displayName": "💼 HR манифест",
+    "icon": "information",
+    "description": "Company culture manifesto — rich text body with team statistics."
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "body": {
+      "type": "richtext"
+    },
+    "stats": {
+      "type": "component",
+      "component": "shared.stat-item",
+      "repeatable": true
+    }
+  }
+}

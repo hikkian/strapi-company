@@ -1,0 +1,35 @@
+{
+  "collectionName": "components_blocks_solutions_tabs",
+  "info": {
+    "displayName": "🔀 Вкладки решений",
+    "icon": "layer",
+    "description": "Two-tab switcher — Citrix (remote work) vs Informatica (Data AI). Product cards in each tab."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "remoteTabLabel": {
+      "type": "string",
+      "default": "Организация работы"
+    },
+    "dataTabLabel": {
+      "type": "string",
+      "default": "Data AI & Аналитика"
+    },
+    "remoteProducts": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    },
+    "dataProducts": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    },
+    "ctaButton": {
+      "type": "component",
+      "component": "shared.link"
+    }
+  }
+}

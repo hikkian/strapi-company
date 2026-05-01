@@ -1,0 +1,35 @@
+{
+  "kind": "collectionType",
+  "collectionName": "category_homes",
+  "info": {
+    "singularName": "category-home",
+    "pluralName": "category-homes",
+    "displayName": "🏠 Категория (главная)"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "products": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::product.product",
+      "mappedBy": "category_home"
+    }
+  }
+}

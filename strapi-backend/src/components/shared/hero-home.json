@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_hero_homes",
+  "info": {
+    "displayName": "🎯 Hero баннер (Главная)",
+    "icon": "star",
+    "description": "Hero-секция главной страницы: бейдж, заголовок, подзаголовок и 2 CTA-кнопки."
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "titlePrimary": {
+      "type": "string"
+    },
+    "titleAccent": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "text"
+    },
+    "primaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.link"
+    },
+    "secondaryCta": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.link"
+    }
+  }
+}

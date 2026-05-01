@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_about_benefits_sections",
+  "info": {
+    "displayName": "✅ Почему выбирают нас",
+    "icon": "check",
+    "description": "Секция с преимуществами компании"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "displayName": "Заголовок",
+      "required": true
+    },
+    "items": {
+      "type": "component",
+      "displayName": "Преимущества",
+      "component": "about.benefit-item",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_shared_office_cards",
+  "info": {
+    "displayName": "Карточка офиса",
+    "icon": "alien"
+  },
+  "options": {},
+  "attributes": {
+    "City": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "Address": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "detail_office_address": {
+      "type": "string",
+      "maxLength": 255
+    },
+    "email": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    }
+  },
+  "config": {}
+}

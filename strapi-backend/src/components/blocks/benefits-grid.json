@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_benefits_grids",
+  "info": {
+    "displayName": "✅ Сетка преимуществ",
+    "icon": "grid",
+    "description": "Grid of benefit cards — highlights advantages of a product or company."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  }
+}

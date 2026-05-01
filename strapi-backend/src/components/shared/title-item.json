@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_title_items",
+  "info": {
+    "displayName": "🏷️ Заголовок пункта",
+    "icon": "bulletList",
+    "description": "Single text item with title only."
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

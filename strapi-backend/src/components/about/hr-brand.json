@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_about_hr_brands",
+  "info": {
+    "displayName": "💼 HR бренд",
+    "icon": "information",
+    "description": "Блок Кто мы для соискателей"
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "displayName": "Бейдж"
+    },
+    "heading": {
+      "type": "string",
+      "displayName": "Заголовок",
+      "required": true
+    },
+    "paragraphs": {
+      "type": "richtext",
+      "displayName": "Текст описания",
+      "required": false
+    },
+    "stats": {
+      "type": "component",
+      "displayName": "Карточки статистики",
+      "component": "about.hr-stat",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "collectionName": "components_blocks_products_catalogs",
+  "info": {
+    "displayName": "📦 Каталог продуктов",
+    "icon": "grid",
+    "description": "Секция карточек продуктов: выбор из коллекции + отдельные описание/теги"
+  },
+  "attributes": {
+    "detailsButtonLabel": {
+      "type": "string",
+      "default": "Узнать подробнее"
+    },
+    "initialItemsCount": {
+      "type": "integer",
+      "displayName": "Карточек при первой загрузке",
+      "default": 6
+    },
+    "loadMoreLabel": {
+      "type": "string",
+      "displayName": "Кнопка «Показать ещё»",
+      "default": "Показать ещё"
+    },
+    "products": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::product.product"
+    }
+  }
+}

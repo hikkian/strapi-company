@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_page_settings",
+  "info": {
+    "displayName": "⚙️ Настройки страницы",
+    "icon": "cog",
+    "description": "Page-level toggles — show newsletter, show CTA, CTA button label & URL."
+  },
+  "attributes": {
+    "showNewsletter": {
+      "type": "boolean",
+      "default": true
+    },
+    "showCta": {
+      "type": "boolean",
+      "default": true
+    },
+    "ctaButtonLabel": {
+      "type": "string"
+    },
+    "ctaButtonUrl": {
+      "type": "string"
+    }
+  }
+}

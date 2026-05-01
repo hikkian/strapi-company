@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_case_content_images",
+  "info": {
+    "displayName": "🖼️ Изображение кейса",
+    "icon": "picture",
+    "description": "Дополнительный блок изображения внутри кейса."
+  },
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ],
+      "required": true
+    },
+    "caption": {
+      "type": "string"
+    }
+  }
+}

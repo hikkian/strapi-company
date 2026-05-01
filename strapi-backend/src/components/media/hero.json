@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_media_heroes",
+  "info": {
+    "displayName": "🎯 Шапка страницы Медиа",
+    "icon": "star",
+    "description": "Hero-секция страницы Медиа с двухчастным заголовком"
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "displayName": "Бейдж"
+    },
+    "titlePrimary": {
+      "type": "string",
+      "displayName": "Первая строка заголовка",
+      "required": true
+    },
+    "titleAccent": {
+      "type": "string",
+      "displayName": "Акцентная строка заголовка (голубая)"
+    },
+    "subtitle": {
+      "type": "text",
+      "displayName": "Подзаголовок"
+    }
+  }
+}

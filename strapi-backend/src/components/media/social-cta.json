@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_media_social_ctas",
+  "info": {
+    "displayName": "📣 Блок подписки в соцсетях",
+    "icon": "share",
+    "description": "Блок «Будьте в курсе IT-трендов» с кнопками соцсетей"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "displayName": "Заголовок",
+      "required": true
+    },
+    "description": {
+      "type": "string",
+      "displayName": "Подзаголовок"
+    },
+    "links": {
+      "type": "component",
+      "displayName": "Кнопки соцсетей",
+      "component": "media.social-link",
+      "repeatable": true
+    }
+  }
+}

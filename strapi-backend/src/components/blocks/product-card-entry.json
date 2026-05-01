@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_blocks_product_card_entries",
+  "info": {
+    "displayName": "🧩 Карточка продукта (для страницы)",
+    "icon": "apps"
+  },
+  "attributes": {
+    "product": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::product.product"
+    }
+  }
+}

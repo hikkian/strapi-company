@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_blocks_vacancies_sections",
+  "info": {
+    "displayName": "👥 Список вакансий",
+    "icon": "user",
+    "description": "Open positions list — title, description, details link."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "string"
+    },
+    "vacancies": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  }
+}

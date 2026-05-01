@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blocks_rich_text",
+  "info": {
+    "displayName": "📄 Богатый текст",
+    "icon": "pencil",
+    "description": "Free-form formatted text — headings, lists, links, images."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "body": {
+      "type": "richtext"
+    }
+  }
+}

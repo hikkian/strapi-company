@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_product_features",
+  "info": {
+    "displayName": "⭐ Функции продукта",
+    "icon": "star",
+    "description": "Key capabilities and features of the product."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "component": "product.feature-item",
+      "repeatable": true
+    }
+  }
+}

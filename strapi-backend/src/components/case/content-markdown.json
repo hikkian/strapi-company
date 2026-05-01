@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_case_content_markdowns",
+  "info": {
+    "displayName": "🧾 Markdown-блок кейса",
+    "icon": "pencil",
+    "description": "Дополнительный форматируемый текстовый блок внутри кейса."
+  },
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "richtext",
+      "required": true
+    }
+  }
+}

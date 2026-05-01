@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_case_share_buttons",
+  "info": {
+    "displayName": "Кнопка шаринга страницы",
+    "icon": "share",
+    "description": "Платформа для шаринга текущей страницы. При необходимости можно переопределить адрес для открытия или копирования."
+  },
+  "attributes": {
+    "platform": {
+      "type": "enumeration",
+      "enum": [
+        "facebook",
+        "x",
+        "linkedin",
+        "copy",
+        "link"
+      ],
+      "required": true,
+      "default": "facebook"
+    },
+    "url": {
+      "type": "string",
+      "displayName": "Ссылка (URL)"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_product_architecture_steps",
+  "info": {
+    "displayName": "Шаг архитектуры",
+    "icon": "bulletList",
+    "description": "Single architecture step with title only."
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "collectionName": "components_case_content_videos",
+  "info": {
+    "displayName": "🎬 Видео кейса",
+    "icon": "play",
+    "description": "Дополнительный видеоблок внутри кейса: файл или внешняя ссылка."
+  },
+  "attributes": {
+    "videoFile": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "videos"
+      ]
+    },
+    "videoUrl": {
+      "type": "string"
+    },
+    "poster": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "caption": {
+      "type": "string"
+    }
+  }
+}

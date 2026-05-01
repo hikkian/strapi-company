@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_about_heroes",
+  "info": {
+    "displayName": "🎯 Hero About",
+    "icon": "star",
+    "description": "Шапка страницы О компании / Карьера"
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string",
+      "displayName": "Бейдж"
+    },
+    "titlePrimary": {
+      "type": "string",
+      "displayName": "Первая строка заголовка",
+      "required": true
+    },
+    "titleAccent": {
+      "type": "string",
+      "displayName": "Акцентная строка заголовка"
+    },
+    "subtitle": {
+      "type": "text",
+      "displayName": "Подзаголовок"
+    }
+  }
+}

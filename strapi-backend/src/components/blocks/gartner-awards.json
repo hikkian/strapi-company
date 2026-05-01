@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_blocks_gartner_awards",
+  "info": {
+    "displayName": "🏆 Награды Gartner",
+    "icon": "star",
+    "description": "Industry awards — Gartner Magic Quadrant, Peer Insights badges, analyst recognitions."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "awards": {
+      "type": "component",
+      "component": "shared.award-item",
+      "repeatable": true
+    }
+  }
+}

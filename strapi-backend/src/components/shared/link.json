@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_shared_links",
+  "info": {
+    "displayName": "🔗 Ссылка / кнопка",
+    "icon": "link",
+    "description": "Переиспользуемая ссылка или кнопка"
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "displayName": "Текст кнопки",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "displayName": "Ссылка (URL)"
+    }
+  }
+}

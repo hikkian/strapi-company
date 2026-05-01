@@ -1,0 +1,34 @@
+{
+  "collectionName": "components_about_vacancies_blocks",
+  "info": {
+    "displayName": "🧑‍💼 Блок вакансий",
+    "icon": "briefcase",
+    "description": "Тексты секции вакансий, сами вакансии берутся из коллекции"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "displayName": "Заголовок",
+      "required": true
+    },
+    "subheading": {
+      "type": "string",
+      "displayName": "Подзаголовок"
+    },
+    "requirementsLabel": {
+      "type": "string",
+      "displayName": "Подпись Требования",
+      "default": "Требования"
+    },
+    "applyLabel": {
+      "type": "string",
+      "displayName": "Текст кнопки отклика",
+      "default": "Откликнуться"
+    },
+    "emptyStateText": {
+      "type": "string",
+      "displayName": "Текст, если вакансий нет",
+      "default": "Сейчас открытых вакансий нет"
+    }
+  }
+}

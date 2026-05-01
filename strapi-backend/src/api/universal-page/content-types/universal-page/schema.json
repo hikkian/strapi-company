@@ -1,0 +1,77 @@
+{
+  "kind": "collectionType",
+  "collectionName": "universal_pages",
+  "info": {
+    "singularName": "universal-page",
+    "pluralName": "universal-pages",
+    "displayName": "🌐 Универсальная страница",
+    "description": "Page builder — create any page from blocks with custom slug routing. All block types available."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title",
+      "required": true
+    },
+    "hero": {
+      "type": "component",
+      "component": "shared.hero",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "blocks": {
+      "type": "dynamiczone",
+      "components": [
+        "blocks.rich-text",
+        "blocks.cta-banner",
+        "blocks.cards-grid",
+        "blocks.stats-section",
+        "blocks.faq-section",
+        "blocks.logos-section",
+        "blocks.gallery",
+        "blocks.testimonials-section",
+        "blocks.solutions-tabs",
+        "blocks.gartner-awards",
+        "blocks.map-section",
+        "blocks.about-preview",
+        "blocks.news-preview",
+        "blocks.contact-form",
+        "blocks.newsletter",
+        "blocks.vacancies-section",
+        "blocks.benefits-grid",
+        "blocks.offices-section",
+        "blocks.hr-manifesto",
+        "product.features",
+        "product.architecture",
+        "product.pain-points",
+        "product.docs-links",
+        "product.trust-block"
+      ],
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}

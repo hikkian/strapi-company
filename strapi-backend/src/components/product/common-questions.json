@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_product_common_questions",
+  "info": {
+    "displayName": "⁉️ Частые вопросы",
+    "icon": "stack"
+  },
+  "options": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "question_answer": {
+      "type": "component",
+      "component": "shared.question-answer",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_faq_sections",
+  "info": {
+    "displayName": "❓ Секция FAQ",
+    "icon": "question",
+    "description": "Frequently asked questions — expandable accordion with Q&A items."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "component": "shared.faq-item",
+      "repeatable": true
+    }
+  }
+}

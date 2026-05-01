@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_blocks_cards_grids",
+  "info": {
+    "displayName": "🃏 Сетка карточек",
+    "icon": "grid",
+    "description": "Universal card grid — 1 to 4 columns. Use for products, services, team members, etc."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "text"
+    },
+    "columns": {
+      "type": "integer",
+      "min": 1,
+      "max": 4,
+      "default": 3
+    },
+    "cards": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  }
+}

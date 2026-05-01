@@ -1,0 +1,55 @@
+{
+  "collectionName": "components_blocks_contact_forms",
+  "info": {
+    "displayName": "📝 Форма контактов",
+    "icon": "envelop",
+    "description": "Contact form with company info — phone, email, submit button, field labels and placeholders."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "submitButtonLabel": {
+      "type": "string"
+    },
+    "privacyText": {
+      "type": "text"
+    },
+    "phoneLabel": {
+      "type": "string"
+    },
+    "emailLabel": {
+      "type": "string"
+    },
+    "nameLabel": {
+      "type": "string"
+    },
+    "namePlaceholder": {
+      "type": "string"
+    },
+    "phonePlaceholder": {
+      "type": "string"
+    },
+    "emailPlaceholder": {
+      "type": "string"
+    },
+    "directionLabel": {
+      "type": "string"
+    },
+    "directionPlaceholder": {
+      "type": "string"
+    },
+    "messageLabel": {
+      "type": "string"
+    },
+    "messagePlaceholder": {
+      "type": "string"
+    }
+  }
+}

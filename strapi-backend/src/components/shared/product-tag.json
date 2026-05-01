@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_shared_product_tags",
+  "info": {
+    "displayName": "Тег продукта",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "maxLength": 255
+    }
+  },
+  "config": {}
+}

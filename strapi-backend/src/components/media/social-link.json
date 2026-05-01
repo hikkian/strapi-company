@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_media_social_links",
+  "info": {
+    "displayName": "🔗 Ссылка на соцсеть",
+    "icon": "link",
+    "description": "Одна ссылка на соцсеть: иконка фиксирована по типу, подпись и ссылка задаются вручную"
+  },
+  "attributes": {
+    "network": {
+      "type": "enumeration",
+      "enum": ["linkedin", "instagram", "telegram", "youtube"],
+      "displayName": "Соцсеть",
+      "description": "Тип определяет иконку. linkedin=LinkedIn, instagram=Instagram, telegram=Telegram, youtube=YouTube",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "displayName": "Подпись",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "displayName": "Ссылка (URL)",
+      "required": true
+    }
+  }
+}

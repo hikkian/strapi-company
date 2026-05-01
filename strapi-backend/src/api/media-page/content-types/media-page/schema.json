@@ -1,0 +1,90 @@
+{
+  "kind": "singleType",
+  "collectionName": "media_pages",
+  "info": {
+    "singularName": "media-page",
+    "pluralName": "media-pages",
+    "displayName": "📰 Медиа-страница",
+    "description": "Страница медиа/новостей: шапка, настройки ленты статей, блок соцсетей."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "pageName": {
+      "type": "string",
+      "displayName": "Название страницы",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "hero": {
+      "type": "component",
+      "displayName": "Шапка страницы",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "media.hero"
+    },
+    "postsFeed": {
+      "type": "component",
+      "displayName": "Лента статей",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "media.posts-feed"
+    },
+    "shareTitle": {
+      "type": "string",
+      "displayName": "Заголовок блока поделиться",
+      "default": "Поделиться",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "shareButtons": {
+      "type": "component",
+      "repeatable": true,
+      "displayName": "Кнопки шаринга",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "case.share-button"
+    },
+    "shareCopiedToast": {
+      "type": "string",
+      "displayName": "Текст уведомления о копировании",
+      "default": "Ссылка скопирована!",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "socialCta": {
+      "type": "component",
+      "displayName": "Блок соцсетей",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "media.social-cta"
+    }
+  }
+}

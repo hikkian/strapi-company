@@ -1,0 +1,20 @@
+{
+  "collectionName": "components_blocks_article_images",
+  "info": {
+    "displayName": "🖼️ Изображение статьи",
+    "icon": "picture",
+    "description": "Блок изображения внутри статьи"
+  },
+  "attributes": {
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "caption": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_product_trust_blocks",
+  "info": {
+    "displayName": "🤝 Блок доверия",
+    "icon": "shield",
+    "description": "Trust signals — certifications, awards, analyst ratings for the product."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "body": {
+      "type": "richtext"
+    },
+    "badges": {
+      "type": "component",
+      "component": "shared.card",
+      "repeatable": true
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "collectionName": "components_case_awards",
+  "info": {
+    "displayName": "🏆 Награда кейса",
+    "icon": "star",
+    "description": "Награда, достижение или важный итог кейса."
+  },
+  "attributes": {
+    "icon": {
+      "type": "enumeration",
+      "enum": [
+        "Award",
+        "CheckCircle2",
+        "Target"
+      ],
+      "default": "Award"
+    },
+    "title": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text",
+      "required": true
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "linkUrl": {
+      "type": "string"
+    }
+  }
+}

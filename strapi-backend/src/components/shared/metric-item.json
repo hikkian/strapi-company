@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_metric_items",
+  "info": {
+    "displayName": "📏 Элемент метрики",
+    "icon": "chartBubble",
+    "description": "Single metric — label and value pair for case study results."
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

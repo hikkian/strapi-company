@@ -1,0 +1,84 @@
+{
+  "kind": "singleType",
+  "collectionName": "library_pages",
+  "info": {
+    "singularName": "library-page",
+    "pluralName": "library-pages",
+    "displayName": "📚 Страница библиотеки",
+    "description": "Страница каталога материалов (герой, фильтры, карточки, рассылка)"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "pageName": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "hero": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "shared.hero"
+    },
+    "allCategoryLabel": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "default": "Все материалы"
+    },
+    "emptyFilterMessage": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "default": "Нет материалов в выбранной категории"
+    },
+    "resourcesCatalog": {
+      "type": "component",
+      "repeatable": false,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "blocks.library-catalog"
+    },
+    "accessModal": {
+      "type": "component",
+      "repeatable": false,
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "blocks.library-access-modal"
+    },
+    "newsletter": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "blocks.newsletter"
+    }
+  }
+}

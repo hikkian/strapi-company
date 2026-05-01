@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_about_hr_stats",
+  "info": {
+    "displayName": "📈 HR статистика",
+    "icon": "chartBubble",
+    "description": "Карточка статистики HR блока"
+  },
+  "attributes": {
+    "value": {
+      "type": "string",
+      "displayName": "Значение",
+      "required": true
+    },
+    "label": {
+      "type": "string",
+      "displayName": "Подпись",
+      "required": true
+    },
+    "accent": {
+      "type": "enumeration",
+      "displayName": "Цвет акцента",
+      "enum": ["teal", "purple", "green"],
+      "default": "teal"
+    },
+    "fullWidth": {
+      "type": "boolean",
+      "displayName": "Растянуть на всю ширину",
+      "default": false
+    }
+  }
+}

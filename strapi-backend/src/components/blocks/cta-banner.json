@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_cta_banners",
+  "info": {
+    "displayName": "🚀 CTA баннер",
+    "icon": "cursor",
+    "description": "Call-to-action banner — title, text, button. Variants: gradient, outline, dark, light."
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

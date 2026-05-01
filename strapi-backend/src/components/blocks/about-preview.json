@@ -1,0 +1,47 @@
+{
+  "collectionName": "components_blocks_about_previews",
+  "info": {
+    "displayName": "🏢 Превью о компании",
+    "icon": "information",
+    "description": "Company snapshot — key facts, stats, partner badges, background image."
+  },
+  "attributes": {
+    "badgeText": {
+      "type": "string"
+    },
+    "heading": {
+      "type": "string"
+    },
+    "keyFactsHeading": {
+      "type": "string"
+    },
+    "keyFacts": {
+      "type": "component",
+      "component": "shared.title-item",
+      "repeatable": true
+    },
+    "stats": {
+      "type": "component",
+      "component": "shared.stat-item",
+      "repeatable": true
+    },
+    "partnerBadgesHeading": {
+      "type": "string"
+    },
+    "partnerBadgesDescription": {
+      "type": "text"
+    },
+    "partnerBadges": {
+      "type": "component",
+      "component": "shared.title-item",
+      "repeatable": true
+    },
+    "backgroundImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}

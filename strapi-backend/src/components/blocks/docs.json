@@ -1,0 +1,28 @@
+{
+  "collectionName": "components_blocks_docs",
+  "info": {
+    "displayName": "📚 Документы",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string",
+      "maxLength": 255,
+      "required": true
+    },
+    "doc": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "files"
+      ]
+    },
+    "typing": {
+      "type": "string",
+      "maxLength": 255
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "🏢 О странице «О нас»",
+    "description": "Страница О компании / Карьера: hero, HR бренд, преимущества, вакансии, форма"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "pageName": {
+      "type": "string",
+      "displayName": "Страница Имя",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "hero": {
+      "type": "component",
+      "displayName": "Шапка страницы",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.hero"
+    },
+    "hrBrand": {
+      "type": "component",
+      "displayName": "HR бренд",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.hr-brand"
+    },
+    "benefits": {
+      "type": "component",
+      "displayName": "Почему выбирают нас",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.benefits-section"
+    },
+    "vacanciesBlock": {
+      "type": "component",
+      "displayName": "Блок вакансий",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.vacancies-block"
+    },
+    "applicationForm": {
+      "type": "component",
+      "displayName": "Форма заявки",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "about.application-form"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "collectionName": "components_about_application_forms",
+  "info": {
+    "displayName": "📝 Заявка соискателя",
+    "icon": "write",
+    "description": "Тексты формы заявки соискателя"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "displayName": "Заголовок",
+      "required": true
+    },
+    "recipientEmail": {
+      "type": "email",
+      "displayName": "📧 Email для получения заявок",
+      "description": "На этот адрес будут приходить все заявки соискателей"
+    },
+    "successHeading": {
+      "type": "string",
+      "displayName": "Заголовок после успешной отправки",
+      "default": "Заявка отправлена!"
+    },
+    "successText": {
+      "type": "string",
+      "displayName": "Текст после успешной отправки",
+      "default": "Мы свяжемся с вами в ближайшее время."
+    },
+    "subheading": {
+      "type": "string",
+      "displayName": "Подзаголовок"
+    },
+    "nameLabel": {
+      "type": "string",
+      "displayName": "Лейбл поля Имя",
+      "default": "Имя"
+    },
+    "namePlaceholder": {
+      "type": "string",
+      "displayName": "Плейсхолдер поля Имя",
+      "default": "Айдос"
+    },
+    "surnameLabel": {
+      "type": "string",
+      "displayName": "Лейбл поля Фамилия",
+      "default": "Фамилия"
+    },
+    "surnamePlaceholder": {
+      "type": "string",
+      "displayName": "Плейсхолдер поля Фамилия",
+      "default": "Сериков"
+    },
+    "emailLabel": {
+      "type": "string",
+      "displayName": "Лейбл поля Email",
+      "default": "Email"
+    },
+    "emailPlaceholder": {
+      "type": "string",
+      "displayName": "Плейсхолдер поля Email",
+      "default": "aidos@example.com"
+    },
+    "phoneLabel": {
+      "type": "string",
+      "displayName": "Лейбл поля Телефон",
+      "default": "Телефон"
+    },
+    "phonePlaceholder": {
+      "type": "string",
+      "displayName": "Плейсхолдер поля Телефон",
+      "default": "+7 (777) 123-45-67"
+    },
+    "resumeLabel": {
+      "type": "string",
+      "displayName": "Лейбл поля Резюме / LinkedIn",
+      "default": "Ссылка на резюме / LinkedIn"
+    },
+    "resumePlaceholder": {
+      "type": "string",
+      "displayName": "Плейсхолдер поля Резюме / LinkedIn",
+      "default": "https://..."
+    },
+    "uploadText": {
+      "type": "string",
+      "displayName": "Текст блока загрузки",
+      "default": "Или перетащите файл резюме сюда"
+    },
+    "uploadHint": {
+      "type": "string",
+      "displayName": "Подсказка блока загрузки",
+      "default": "PDF, DOCX до 5MB"
+    },
+    "submitLabel": {
+      "type": "string",
+      "displayName": "Текст кнопки отправки",
+      "default": "Отправить заявку"
+    },
+    "privacyText": {
+      "type": "string",
+      "displayName": "Текст под кнопкой",
+      "default": "Нажимая кнопку, вы даете согласие на обработку персональных данных."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_shared_stat_items",
+  "info": {
+    "displayName": "📈 Элемент статистики",
+    "icon": "chartBubble",
+    "description": "Single stat — value (e.g. '500+') and label (e.g. 'clients')."
+  },
+  "attributes": {
+    "label": {
+      "type": "string",
+      "required": true
+    },
+    "value": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

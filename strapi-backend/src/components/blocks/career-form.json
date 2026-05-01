@@ -1,0 +1,80 @@
+{
+  "collectionName": "components_blocks_career_forms",
+  "info": {
+    "displayName": "📝 Форма карьеры",
+    "icon": "briefcase",
+    "description": "Career application form — labels, placeholders, submit button text."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "string"
+    },
+    "nameLabel": {
+      "type": "string",
+      "default": "Имя"
+    },
+    "namePlaceholder": {
+      "type": "string",
+      "default": "Ваше имя"
+    },
+    "surnameLabel": {
+      "type": "string",
+      "default": "Фамилия"
+    },
+    "surnamePlaceholder": {
+      "type": "string",
+      "default": "Ваша фамилия"
+    },
+    "emailLabel": {
+      "type": "string",
+      "default": "Email"
+    },
+    "emailPlaceholder": {
+      "type": "string",
+      "default": "your@email.com"
+    },
+    "phoneLabel": {
+      "type": "string",
+      "default": "Телефон"
+    },
+    "phonePlaceholder": {
+      "type": "string",
+      "default": "+7 (___) ___-__-__"
+    },
+    "resumeLabel": {
+      "type": "string",
+      "default": "Ссылка на резюме"
+    },
+    "resumePlaceholder": {
+      "type": "string",
+      "default": "https://hh.kz/resume/..."
+    },
+    "uploadText": {
+      "type": "string",
+      "default": "Перетащите файл резюме или нажмите для выбора"
+    },
+    "uploadHint": {
+      "type": "string",
+      "default": "PDF, DOC, DOCX — до 10 МБ"
+    },
+    "submitLabel": {
+      "type": "string",
+      "default": "Отправить заявку"
+    },
+    "privacyText": {
+      "type": "string",
+      "default": "Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности"
+    },
+    "requirementsLabel": {
+      "type": "string",
+      "default": "Требования"
+    },
+    "applyLabel": {
+      "type": "string",
+      "default": "Откликнуться"
+    }
+  }
+}

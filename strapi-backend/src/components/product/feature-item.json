@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_product_feature_items",
+  "info": {
+    "displayName": "Элемент возможности",
+    "icon": "bulletList",
+    "description": "Product feature item with title and description only."
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}

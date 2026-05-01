@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_shared_cards",
+  "info": {
+    "displayName": "🃏 Карточка",
+    "icon": "grid",
+    "description": "Universal card — title, text, image, icon key, link URL."
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images"
+      ]
+    },
+    "description": {
+      "type": "text",
+      "required": false
+    }
+  }
+}

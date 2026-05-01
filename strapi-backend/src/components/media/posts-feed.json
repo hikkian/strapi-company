@@ -1,0 +1,45 @@
+{
+  "collectionName": "components_media_posts_feeds",
+  "info": {
+    "displayName": "📋 Настройки ленты статей",
+    "icon": "layer",
+    "description": "Тексты, подписи и параметры отображения ленты статей"
+  },
+  "attributes": {
+    "allCategoryLabel": {
+      "type": "string",
+      "displayName": "Вкладка «Все»",
+      "default": "Все материалы"
+    },
+    "featuredBadge": {
+      "type": "string",
+      "displayName": "Бейдж главной статьи",
+      "default": "Главное"
+    },
+    "readMoreLabel": {
+      "type": "string",
+      "displayName": "Кнопка «Читать полностью»",
+      "default": "Читать полностью"
+    },
+    "loadMoreLabel": {
+      "type": "string",
+      "displayName": "Кнопка «Загрузить ещё»",
+      "default": "Загрузить ещё"
+    },
+    "emptyStateText": {
+      "type": "string",
+      "displayName": "Текст при пустой ленте",
+      "default": "Статьи скоро появятся"
+    },
+    "initialItemsCount": {
+      "type": "integer",
+      "displayName": "Статей при первой загрузке",
+      "default": 6
+    },
+    "showFeaturedCard": {
+      "type": "boolean",
+      "displayName": "Показывать большую первую карточку",
+      "default": true
+    }
+  }
+}

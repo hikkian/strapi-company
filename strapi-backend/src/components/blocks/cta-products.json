@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_blocks_cta_products",
+  "info": {
+    "displayName": "📣 CTA секция (Продукты)",
+    "icon": "bullhorn",
+    "description": "CTA блок страницы продуктов с двумя кнопками"
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "primaryButton": {
+      "type": "component",
+      "repeatable": false,
+      "component": "shared.link"
+    }
+  }
+}

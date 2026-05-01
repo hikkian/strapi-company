@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_blocks_map_sections",
+  "info": {
+    "displayName": "🗺️ География",
+    "icon": "pinMap",
+    "description": "Presence map text — heading and subtitle."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subheading": {
+      "type": "string"
+    }
+  }
+}

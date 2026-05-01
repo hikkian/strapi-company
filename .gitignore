@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment (secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+/strapi-backend/.tmp/
+
+# Dependencies (covered by subfolder .gitignore too)
+node_modules/
+
+# Strapi
+
+# Frontend

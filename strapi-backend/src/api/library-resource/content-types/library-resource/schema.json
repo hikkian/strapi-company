@@ -1,0 +1,105 @@
+{
+  "kind": "collectionType",
+  "collectionName": "library_resources",
+  "info": {
+    "singularName": "library-resource",
+    "pluralName": "library-resources",
+    "displayName": "📚 Материал библиотеки",
+    "description": "Knowledge base docs — white papers, guides, datasheets, webinar recordings. Supports gated downloads."
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "library_category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::library-category.library-category",
+      "inversedBy": "library_resources"
+    },
+    "file": {
+      "type": "media",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      },
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "files",
+        "images"
+      ]
+    },
+    "is_public": {
+      "type": "boolean",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      },
+      "default": true
+    },
+    "description": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "required": true
+    },
+    "email_html": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "newsletter_delivery_status": {
+      "type": "enumeration",
+      "enum": [
+        "draft",
+        "ready",
+        "sent"
+      ],
+      "default": "draft",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "newsletter_subject": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "notification_sent_at": {
+      "type": "datetime",
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_blocks_newsletters",
+  "info": {
+    "displayName": "📧 Подписка на рассылку",
+    "icon": "envelop",
+    "description": "Email subscription form — heading, description, email input, submit button."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "text": {
+      "type": "text"
+    },
+    "buttonLabel": {
+      "type": "string",
+      "default": "Подписаться"
+    },
+    "placeholder": {
+      "type": "string",
+      "default": "Ваш email"
+    }
+  }
+}

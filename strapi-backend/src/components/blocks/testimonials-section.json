@@ -1,0 +1,31 @@
+{
+  "collectionName": "components_blocks_testimonials_sections",
+  "info": {
+    "displayName": "💬 Карусель отзывов",
+    "icon": "quote",
+    "description": "Client testimonials carousel — name, role, quote, avatar photo."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "buttonText": {
+      "type": "string"
+    },
+    "initialItemsCount": {
+      "type": "integer",
+      "displayName": "Отзывов при первой загрузке",
+      "default": 3
+    },
+    "loadMoreLabel": {
+      "type": "string",
+      "displayName": "Кнопка «Показать ещё»",
+      "default": "Показать ещё"
+    },
+    "testimonials": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::testimonial.testimonial"
+    }
+  }
+}

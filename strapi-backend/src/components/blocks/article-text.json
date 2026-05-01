@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_blocks_article_texts",
+  "info": {
+    "displayName": "🧾 Текст статьи",
+    "icon": "pencil",
+    "description": "Текстовый блок для тела статьи"
+  },
+  "attributes": {
+    "body": {
+      "type": "richtext"
+    }
+  }
+}

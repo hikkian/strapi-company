@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_blocks_stats_sections",
+  "info": {
+    "displayName": "📊 Счётчик статистики",
+    "icon": "chartBubble",
+    "description": "Key numbers block — clients, years of experience, projects, etc."
+  },
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "items": {
+      "type": "component",
+      "component": "shared.stat-item",
+      "repeatable": true
+    }
+  }
+}

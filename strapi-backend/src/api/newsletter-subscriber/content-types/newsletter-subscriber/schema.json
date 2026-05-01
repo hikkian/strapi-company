@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "newsletter_subscribers",
+  "info": {
+    "singularName": "newsletter-subscriber",
+    "pluralName": "newsletter-subscribers",
+    "displayName": "📬 Подписчики рассылки",
+    "description": "Email subscribers collected from newsletter forms on the website."
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "email": {
+      "type": "email",
+      "required": true,
+      "unique": true
+    },
+    "subscriptionStatus": {
+      "type": "enumeration",
+      "enum": [
+        "active",
+        "unsubscribed"
+      ],
+      "default": "active",
+      "required": true
+    },
+    "source": {
+      "type": "string"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "subscribedAt": {
+      "type": "datetime"
+    },
+    "lastSubscribedAt": {
+      "type": "datetime"
+    }
+  }
+}

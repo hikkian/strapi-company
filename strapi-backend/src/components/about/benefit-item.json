@@ -1,0 +1,25 @@
+{
+  "collectionName": "components_about_benefit_items",
+  "info": {
+    "displayName": "⭐ Преимущество",
+    "icon": "grid",
+    "description": "Карточка преимущества в блоке Почему выбирают нас"
+  },
+  "attributes": {
+    "iconKey": {
+      "type": "enumeration",
+      "displayName": "Иконка",
+      "enum": ["academy", "globe", "innovation", "career", "award", "comfort"],
+      "default": "academy"
+    },
+    "title": {
+      "type": "string",
+      "displayName": "Заголовок",
+      "required": true
+    },
+    "description": {
+      "type": "text",
+      "displayName": "Описание"
+    }
+  }
+}
