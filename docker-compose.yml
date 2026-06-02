@@ -33,6 +33,7 @@ services:
       dockerfile: Dockerfile
       args:
         BASE_IMAGE: ${STRAPI_BASE_IMAGE:-node:20-bookworm-slim}
+        STRAPI_BUILD_MODE: ${STRAPI_BUILD_MODE:-development}
     container_name: company-strapi
     init: true
     restart: unless-stopped
@@ -45,10 +46,11 @@ services:
       qdrant:
         condition: service_started
     environment:
-      NODE_ENV: production
+      NODE_ENV: ${STRAPI_NODE_ENV:-development}
       HOST: 0.0.0.0
       PORT: 1337
       IS_PROXIED: "true"
+      CHOKIDAR_USEPOLLING: ${CHOKIDAR_USEPOLLING:-true}
       PUBLIC_URL: ${PUBLIC_URL:-}
       DATABASE_CLIENT: postgres
       DATABASE_HOST: postgres
@@ -90,7 +92,16 @@ services:
       SMTP_PASS: ${SMTP_PASS:-}
       SMTP_FROM: ${SMTP_FROM:-}
     volumes:
+      - ./strapi-backend/src:/app/src
+      - ./strapi-backend/config:/app/config
+      - ./strapi-backend/database:/app/database
+      - ./strapi-backend/public:/app/public
+      - ./strapi-backend/types:/app/types
       - strapi_uploads:/app/public/uploads
+    command:
+      - sh
+      - -lc
+      - node node_modules/@strapi/strapi/bin/strapi.js ${STRAPI_COMMAND:-develop}
     ports:
       - "1337:1337"
 

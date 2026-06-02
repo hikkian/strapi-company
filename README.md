@@ -179,6 +179,18 @@ bash scripts/generate-env.sh
 
 Then review `.env` and fill the values that match your environment before first start.
 
+Default local Docker behavior:
+
+- Strapi starts in `develop` mode so Content-Type Builder can edit schemas
+- schema changes are written back into `strapi-backend/src`, `config`, `database`, `public`, and `types`
+- the same `docker-compose.yml` is used for both local editing and production-style startup
+
+To switch the same stack to production behavior, set these variables in `.env` before startup:
+
+- `STRAPI_BUILD_MODE=production`
+- `STRAPI_NODE_ENV=production`
+- `STRAPI_COMMAND=start`
+
 Minimum production checklist before running containers:
 
 - set a stable `PUBLIC_URL`
